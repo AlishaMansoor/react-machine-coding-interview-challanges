@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+html, body {
+ color: rgb(218, 212, 212);
+ background-color: rgb(24, 60, 89);
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
